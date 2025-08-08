@@ -25,11 +25,12 @@
 
 import React, { useState } from 'react'
 
-import Counter from './Components/Counter'
 
-import SpreadOperator from './SpreadOperator'
 
-import CleanUp from './Components/CleanUp'
+
+
+
+import Counter from './components/HOOKS/useeffect'
 
 const App = () => {
 
